@@ -1,5 +1,5 @@
 context:
-  version: "9.0.5"
+  version: "9.0.6"
 
 package:
   name: jql
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/yamafaktory/jql/archive/refs/tags/jql-v${{ version }}.tar.gz
-  sha256: ff717f7966b4ffdaa78ae04f89b782ca380de67ec997672652dca3afe096c1d0
+  sha256: e04520c8058b6973a65e80fbbb30fc2d89ef161eb974cb66b8e9fbbf04f4aff8
 
 build:
   number: 0
